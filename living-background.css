@@ -1,24 +1,212 @@
-/* Protea Living Background (drop-in, prefers-reduced-motion & mobile-tap safe) */
+/* Protea Living Background v2 — latent, compositor-only, zero-lag, prefers-reduced-motion & mobile-tap safe */
+.wrap {
+  position: relative;
+  z-index: 2;
+}
+
 .protea-living-bg {
-  position: fixed; inset: 0; z-index: 0; pointer-events: none;
-  opacity: 0; transition: opacity 420ms ease, transform 600ms ease;
-  background-size: cover; background-position: center;
-  filter: blur(2px) brightness(0.32) saturate(1.15);
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0;
+  overflow: hidden;
+  contain: strict;
+  will-change: opacity;
+  transition: opacity 320ms cubic-bezier(0.16, 1, 0.3, 1);
 }
-.protea-living-bg.active { opacity: 1; }
+
+.protea-living-bg.active {
+  opacity: 1;
+}
+
+.protea-living-layer {
+  position: absolute;
+  inset: -3%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  will-change: opacity, transform;
+  transform: translate3d(0, 0, 0) scale(1.03);
+  transition: opacity 340ms ease, transform 420ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.protea-living-layer.visible {
+  opacity: 1;
+}
+
+.protea-living-scrim {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at 72% 28%,
+    rgba(16, 10, 28, 0.44) 0%,
+    rgba(11, 7, 20, 0.84) 78%
+  );
+}
+
+/* Pause competing background animations while living background is active */
+body.protea-living-active #hero-bg {
+  visibility: hidden !important;
+}
+
+body.protea-living-active .infinite-cards-track,
+body.protea-living-active .text-loop-track {
+  animation-play-state: paused !important;
+}
+
+/* Keep light-mode typography crisp and readable over the dark scrim */
+body.protea-living-active {
+  --ink: #F8FAFC;
+  --muted: #CBD5E1;
+  --line: rgba(248, 250, 252, 0.16);
+  --card-bg: rgba(15, 10, 26, 0.72);
+  color: #F8FAFC;
+}
+
+body.protea-living-active .project-card,
+body.protea-living-active .tilt-card-inner {
+  background: rgba(15, 10, 26, 0.72);
+  border-color: rgba(244, 114, 182, 0.34);
+  color: #F8FAFC;
+}
+
+/* Proof card (compositor-only opacity + transform) */
 .protea-living-card {
-  position: fixed; right: 20px; bottom: 20px; z-index: 60;
-  max-width: 360px; padding: 14px 16px; border-radius: 14px;
-  background: rgba(18, 14, 20, 0.9); color: #f8fafc;
-  border: 1px solid rgba(244, 114, 182, 0.35);
-  box-shadow: 0 18px 40px rgba(0,0,0,0.45);
-  backdrop-filter: blur(10px); display: none;
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 80;
+  width: min(370px, calc(100vw - 32px));
+  padding: 15px 17px;
+  border-radius: 16px;
+  background: rgba(14, 10, 24, 0.92);
+  color: #f8fafc;
+  border: 1px solid rgba(244, 114, 182, 0.38);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.52);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate3d(0, 12px, 0);
+  will-change: opacity, transform;
+  transition: opacity 240ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 260ms cubic-bezier(0.16, 1, 0.3, 1);
 }
-.protea-living-card.open { display: block; }
-.protea-living-links { display: flex; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
+
+.protea-living-card.open {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translate3d(0, 0, 0);
+}
+
+.protea-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.protea-card-kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f472b6;
+}
+
+.protea-card-close {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #f8fafc;
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 15px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.protea-card-close:hover {
+  background: rgba(244, 114, 182, 0.25);
+}
+
+.protea-card-title {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.25;
+  margin-top: 6px;
+  color: #ffffff;
+}
+
+.protea-card-meta {
+  font-size: 12px;
+  color: #cbd5e1;
+  margin-top: 3px;
+}
+
+.protea-card-summary {
+  font-size: 13px;
+  line-height: 1.45;
+  color: #e2e8f0;
+  margin-top: 7px;
+}
+
+.protea-card-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 9px;
+}
+
+.protea-card-chip {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(244, 114, 182, 0.14);
+  border: 1px solid rgba(244, 114, 182, 0.3);
+  color: #fbcfe8;
+}
+
+.protea-living-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 11px;
+  flex-wrap: wrap;
+}
+
 .protea-living-links a {
-  color: #f472b6; text-decoration: none; font-size: 13px; font-weight: 600;
+  color: #f472b6;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
 }
+
+.protea-living-links a:hover {
+  text-decoration: underline;
+}
+
+[data-protea-proof] {
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .protea-living-card {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    width: auto;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .protea-living-bg { transition: none !important; transform: none !important; }
+  .protea-living-bg,
+  .protea-living-layer,
+  .protea-living-card {
+    transition: none !important;
+    transform: none !important;
+  }
 }

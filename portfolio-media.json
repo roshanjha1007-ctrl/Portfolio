@@ -13,13 +13,17 @@
       "repo_url": "https://github.com/roshanjha1007-ctrl/Bulksetu",
       "is_private": false,
       "preview_image": "",
-      "mode": "project_card"
+      "mode": "project_card",
+      "accent": [
+        "#0f766e",
+        "#312e81"
+      ]
     },
     {
       "id": "cv:healthbridge",
       "kind": "project",
       "title": "HealthBridge \u2013 Rural Healthcare Telemedicine Platform",
-      "summary": "Built a rural-first telemedicine platform supporting doctor booking, video consultations and secure payments across patient, doctor and field-agent workflows; taken to Smart India Hackathon 2026 after",
+      "summary": "Rural-first telemedicine platform with doctor booking, LiveKit video consults, and secure payments. Taken to Smart India Hackathon 2026 & IDE Bootcamp Finalist.",
       "skills": [
         "React",
         "Socket.io",
@@ -27,11 +31,15 @@
         "LiveKit",
         "Express"
       ],
-      "live_url": "",
+      "live_url": "https://health-bridge-frontend-rosy.vercel.app/login",
       "repo_url": "",
       "is_private": false,
-      "preview_image": "",
-      "mode": "project_card"
+      "preview_image": "assets/previews/healthbridge.webp",
+      "mode": "project_card",
+      "accent": [
+        "#0ea5e9",
+        "#6d28d9"
+      ]
     },
     {
       "id": "github:roshanjha1007-ctrl/NalNeel",
@@ -45,13 +53,17 @@
       "repo_url": "https://github.com/roshanjha1007-ctrl/NalNeel",
       "is_private": false,
       "preview_image": "",
-      "mode": "project_card"
+      "mode": "project_card",
+      "accent": [
+        "#0369a1",
+        "#1e1b4b"
+      ]
     },
     {
       "id": "cv:neuronex",
       "kind": "project",
       "title": "NeuroNex \u2013 Neuromorphic Computing Prototype",
-      "summary": "Built a working neuromorphic-computing prototype during a 24-hour hackathon at VIT Bhopal from zero domain knowledge in a five-member team.",
+      "summary": "Working neuromorphic computing prototype built in 24 hours at VIT Bhopal from zero domain knowledge in a five-member team.",
       "skills": [
         "scikit-learn",
         "WebSockets",
@@ -60,38 +72,50 @@
         "FastAPI"
       ],
       "live_url": "",
-      "repo_url": "",
+      "repo_url": "https://github.com/roshanjha1007-ctrl/synops_sec",
       "is_private": false,
-      "preview_image": "",
-      "mode": "project_card"
+      "preview_image": "assets/previews/neuronex.webp",
+      "mode": "project_card",
+      "accent": [
+        "#7c3aed",
+        "#db2777"
+      ]
     },
     {
       "id": "github:roshanjha1007-ctrl/Portfolio",
       "kind": "project",
       "title": "Portfolio",
-      "summary": "Built project",
+      "summary": "Personal portfolio with interactive ASCII portrait, WebGL hero, and latent living proof backgrounds.",
       "skills": [
         "JavaScript"
       ],
-      "live_url": "",
+      "live_url": "https://roshanjha1007.cv/",
       "repo_url": "https://github.com/roshanjha1007-ctrl/Portfolio",
       "is_private": false,
-      "preview_image": "",
-      "mode": "project_card"
+      "preview_image": "assets/previews/portfolio.webp",
+      "mode": "project_card",
+      "accent": [
+        "#8b2fc9",
+        "#f472b6"
+      ]
     },
     {
       "id": "github:roshanjha1007-ctrl/protea",
       "kind": "project",
       "title": "protea",
-      "summary": "Built project",
+      "summary": "Local-first personal AI career manager on Neo4j, FastAPI, RAG, and native macOS Swift app.",
       "skills": [
         "Python"
       ],
       "live_url": "",
       "repo_url": "https://github.com/roshanjha1007-ctrl/protea",
       "is_private": false,
-      "preview_image": "",
-      "mode": "project_card"
+      "preview_image": "assets/previews/protea.webp",
+      "mode": "project_card",
+      "accent": [
+        "#be185d",
+        "#6d28d9"
+      ]
     },
     {
       "id": "github:roshanjha1007-ctrl/Subscription_Management_System",
@@ -105,7 +129,11 @@
       "repo_url": "https://github.com/roshanjha1007-ctrl/Subscription_Management_System",
       "is_private": false,
       "preview_image": "",
-      "mode": "project_card"
+      "mode": "project_card",
+      "accent": [
+        "#4338ca",
+        "#701a75"
+      ]
     },
     {
       "id": "github:roshanjha1007-ctrl/TaskNotes",
@@ -118,8 +146,12 @@
       "live_url": "",
       "repo_url": "https://github.com/roshanjha1007-ctrl/TaskNotes",
       "is_private": false,
-      "preview_image": "",
-      "mode": "project_card"
+      "preview_image": "assets/previews/tasknotes.webp",
+      "mode": "project_card",
+      "accent": [
+        "#2563eb",
+        "#4f46e5"
+      ]
     },
     {
       "id": "github:roshanjha1007-ctrl/vkc1",
@@ -133,7 +165,11 @@
       "repo_url": "https://github.com/roshanjha1007-ctrl/vkc1",
       "is_private": false,
       "preview_image": "",
-      "mode": "project_card"
+      "mode": "project_card",
+      "accent": [
+        "#581c87",
+        "#831843"
+      ]
     }
   ],
   "credentials": [
@@ -144,7 +180,12 @@
       "issuer": "Google Skills",
       "issued_at": "Sep 28, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28440371",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Sep 28, 2026 EDT)."
     },
     {
       "id": "skills:c2c4adbd64e4b7",
@@ -153,7 +194,12 @@
       "issuer": "Google Skills",
       "issued_at": "Sep 27, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28415925",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Sep 27, 2026 EDT)."
     },
     {
       "id": "skills:a5a1ff2cd7dd6c",
@@ -162,7 +208,12 @@
       "issuer": "Google Skills",
       "issued_at": "Sep 27, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28415940",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Sep 27, 2026 EDT)."
     },
     {
       "id": "skills:37397afe216112",
@@ -171,7 +222,12 @@
       "issuer": "Google Skills",
       "issued_at": "Sep 27, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28413391",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Sep 27, 2026 EDT)."
     },
     {
       "id": "skills:43f5bd8a002d05",
@@ -180,7 +236,12 @@
       "issuer": "Google Skills",
       "issued_at": "Oct 4, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28633925",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Oct 4, 2026 EDT)."
     },
     {
       "id": "skills:b517d10f1e546a",
@@ -189,7 +250,12 @@
       "issuer": "Google Skills",
       "issued_at": "Oct 30, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29251232",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Oct 30, 2026 EDT)."
     },
     {
       "id": "skills:6b2032b279e50b",
@@ -198,7 +264,12 @@
       "issuer": "Google Skills",
       "issued_at": "Oct 30, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29247993",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Oct 30, 2026 EDT)."
     },
     {
       "id": "skills:039259f9f594c8",
@@ -207,7 +278,12 @@
       "issuer": "Google Skills",
       "issued_at": "Oct 30, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29247033",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Oct 30, 2026 EDT)."
     },
     {
       "id": "skills:f26db3fca2d1d1",
@@ -216,7 +292,12 @@
       "issuer": "Google Skills",
       "issued_at": "Oct 30, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29244751",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Oct 30, 2026 EDT)."
     },
     {
       "id": "skills:3b7a9aa36fc183",
@@ -225,7 +306,12 @@
       "issuer": "Google Skills",
       "issued_at": "Oct 3, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28628006",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Oct 3, 2026 EDT)."
     },
     {
       "id": "skills:520fb3f7b52b8f",
@@ -234,7 +320,12 @@
       "issuer": "Google Skills",
       "issued_at": "Oct 3, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28628218",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Oct 3, 2026 EDT)."
     },
     {
       "id": "skills:1580e6f8bd8816",
@@ -243,7 +334,12 @@
       "issuer": "Google Skills",
       "issued_at": "Oct 3, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28628228",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Oct 3, 2026 EDT)."
     },
     {
       "id": "skills:3910e356cfe2b4",
@@ -252,7 +348,12 @@
       "issuer": "Google Skills",
       "issued_at": "Oct 2, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28603863",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Oct 2, 2026 EDT)."
     },
     {
       "id": "skills:b2c1c695a5c906",
@@ -261,7 +362,12 @@
       "issuer": "Google Skills",
       "issued_at": "Oct 2, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28603873",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Oct 2, 2026 EDT)."
     },
     {
       "id": "skills:2a680ed9eac638",
@@ -270,7 +376,12 @@
       "issuer": "Google Skills",
       "issued_at": "Nov 29, 2026 EST",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/30000166",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Nov 29, 2026 EST)."
     },
     {
       "id": "skills:b8b35eb1365129",
@@ -279,7 +390,12 @@
       "issuer": "Google Skills",
       "issued_at": "Nov 28, 2026 EST",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29985412",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Nov 28, 2026 EST)."
     },
     {
       "id": "skills:dbb4ce90a0d98b",
@@ -288,7 +404,12 @@
       "issuer": "Google Skills",
       "issued_at": "Nov 28, 2026 EST",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29999388",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Nov 28, 2026 EST)."
     },
     {
       "id": "skills:e9c3a23c506272",
@@ -297,7 +418,12 @@
       "issuer": "Google Skills",
       "issued_at": "Nov 27, 2026 EST",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29985274",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Nov 27, 2026 EST)."
     },
     {
       "id": "skills:96cadb24b9d795",
@@ -306,7 +432,12 @@
       "issuer": "Google Skills",
       "issued_at": "Nov 19, 2026 EST",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29753677",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Nov 19, 2026 EST)."
     },
     {
       "id": "skills:ff843566e27642",
@@ -315,7 +446,12 @@
       "issuer": "Google Skills",
       "issued_at": "Nov 19, 2026 EST",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29755616",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Nov 19, 2026 EST)."
     },
     {
       "id": "skills:385ba56c25e253",
@@ -324,7 +460,12 @@
       "issuer": "Google Skills",
       "issued_at": "Jul 31, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/26165022",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Jul 31, 2026 EDT)."
     },
     {
       "id": "skills:d3c7ab4e710027",
@@ -333,7 +474,12 @@
       "issuer": "Google Skills",
       "issued_at": "Jul 31, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/26177231",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Jul 31, 2026 EDT)."
     },
     {
       "id": "skills:aa1639eebe91d9",
@@ -342,7 +488,12 @@
       "issuer": "Google Skills",
       "issued_at": "Jul 29, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/26064503",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Jul 29, 2026 EDT)."
     },
     {
       "id": "skills:60836ac772f7f6",
@@ -351,7 +502,12 @@
       "issuer": "Google Skills",
       "issued_at": "Jul 29, 2026 EDT",
       "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/26064439",
-      "posts": []
+      "posts": [],
+      "accent": [
+        "#4f46e5",
+        "#7e22ce"
+      ],
+      "summary": "Verified badge issued by Google Skills (Jul 29, 2026 EDT)."
     }
   ],
   "achievements": [
@@ -361,5 +517,142 @@
     "Naukri Campus Young Turks 2026 \u2013 Rank 24,965 among 4 lakh+ participants in Round 1; qualified for Round 2 (Coding track).",
     "Hackathons \u2013 Top 15 teams at Dronpratimb college hackathon; participant in the national UIDAI Hackathon and NeuroNex 2026."
   ],
-  "dead_links": []
+  "dead_links": [],
+  "highlights": [
+    {
+      "id": "highlight:gsa-2026",
+      "kind": "credential",
+      "title": "Google Student Ambassador 2026",
+      "issuer": "Google \u00b7 Celestial Badge",
+      "issued_at": "2026",
+      "summary": "Ranked among top ambassadors nationally; ran monthly hands-on Gemini sessions reaching 100+ students on campus.",
+      "highlights": [
+        "Celestial Badge",
+        "100+ Students",
+        "Gemini Workshops"
+      ],
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581",
+      "accent": [
+        "#2563eb",
+        "#7c3aed"
+      ],
+      "posts": []
+    },
+    {
+      "id": "highlight:aws-campus-leader",
+      "kind": "credential",
+      "title": "AWS Student Builder Campus Leader",
+      "issuer": "Amazon Web Services",
+      "issued_at": "2026",
+      "summary": "Selected as the sole Campus Leader for the college after qualifying interview to lead cloud builder sessions.",
+      "highlights": [
+        "1 Seat / College",
+        "Cloud Builder",
+        "AWS Community"
+      ],
+      "url": "https://www.credly.com/users/roshanjha1007/badges",
+      "accent": [
+        "#d97706",
+        "#7c2d12"
+      ],
+      "posts": []
+    },
+    {
+      "id": "highlight:fund-my-crazy",
+      "kind": "credential",
+      "title": "Fund My Crazy, IIT Delhi",
+      "issuer": "IIT Delhi \u00b7 Google Student Ambassador Invite",
+      "issued_at": "2026",
+      "summary": "Invited as a Google Student Ambassador to attend the pitch showcase where 10 startup ideas competed for a Rs 1 Crore prize pool.",
+      "highlights": [
+        "IIT Delhi",
+        "Invited Delegate",
+        "Startup Pitch"
+      ],
+      "accent": [
+        "#db2777",
+        "#4c1d95"
+      ],
+      "posts": []
+    },
+    {
+      "id": "highlight:ide-bootcamp",
+      "kind": "credential",
+      "title": "Wadhwani Foundation IDE Bootcamp 2026",
+      "issuer": "Wadhwani Foundation \u00b7 AICTE",
+      "issued_at": "2026",
+      "summary": "National-level bootcamp finalist with HealthBridge, built over a year and taken to Smart India Hackathon 2026.",
+      "highlights": [
+        "Finalist",
+        "HealthBridge",
+        "SIH 2026"
+      ],
+      "live_url": "https://health-bridge-frontend-rosy.vercel.app/login",
+      "preview_image": "assets/previews/healthbridge.webp",
+      "accent": [
+        "#0ea5e9",
+        "#6d28d9"
+      ],
+      "posts": []
+    },
+    {
+      "id": "highlight:hackathons",
+      "kind": "credential",
+      "title": "Hackathons \u2014 Dronpratimb \u00b7 UIDAI \u00b7 NeuroNex",
+      "issuer": "National & Campus Hackathons",
+      "issued_at": "2026",
+      "summary": "Top 15 teams at Dronpratimb hackathon, participant at national UIDAI Hackathon, and 24-hour NeuroNex 2026 sprint at VIT Bhopal.",
+      "highlights": [
+        "Top 15 Dronpratimb",
+        "UIDAI National",
+        "VIT Bhopal 24h"
+      ],
+      "repo_url": "https://github.com/roshanjha1007-ctrl/synops_sec",
+      "preview_image": "assets/previews/neuronex.webp",
+      "accent": [
+        "#7c3aed",
+        "#db2777"
+      ],
+      "posts": []
+    },
+    {
+      "id": "highlight:young-turks",
+      "kind": "credential",
+      "title": "Naukri Campus Young Turks 2026",
+      "issuer": "Naukri Campus",
+      "issued_at": "2026",
+      "summary": "Ranked 24,965 among 4 lakh+ participants in Round 1 and qualified for Round 2 in the Coding track.",
+      "highlights": [
+        "Top ~6%",
+        "4 Lakh+ Pool",
+        "Round 2 Coding"
+      ],
+      "accent": [
+        "#059669",
+        "#1e3a8a"
+      ],
+      "posts": []
+    },
+    {
+      "id": "highlight:credly-badges",
+      "kind": "credential",
+      "title": "60+ Verified Credly & Google Skills Badges",
+      "issuer": "Credly \u00b7 Google Cloud \u00b7 DeepMind",
+      "issued_at": "2026",
+      "summary": "Verified hands-on labs across Google Cloud, Gemini ADK, DeepMind Small Language Models, Kubernetes, BigQuery, and Apigee X.",
+      "highlights": [
+        "DeepMind SLM",
+        "Gemini ADK",
+        "Cloud & GKE",
+        "60+ Verified"
+      ],
+      "url": "https://www.credly.com/users/roshanjha1007/badges",
+      "accent": [
+        "#4f46e5",
+        "#9333ea"
+      ],
+      "posts": []
+    }
+  ],
+  "version": "hv2"
 }

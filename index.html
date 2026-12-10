@@ -249,7 +249,7 @@ footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--m
 </style>
 <link rel="stylesheet" href="transitions.css">
 <link rel="stylesheet" href="hero-bg.css">
-  <link rel="stylesheet" href="living-background.css">
+  <link rel="stylesheet" href="living-background.css?v=hv2">
 </head>
 <body>
 <div id="target-cursor" class="target-cursor" aria-hidden="true">
@@ -359,7 +359,7 @@ footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--m
     <h2>Projects</h2>
     <div class="bento-grid">
       <!-- 1. HealthBridge: Featured Bento Card with Magic UI Border Beam -->
-      <div class="row project-card featured-project bento-card bento-featured">
+      <div class="row project-card featured-project bento-card bento-featured" data-protea-proof="cv:healthbridge">
         <div class="border-beam" aria-hidden="true"></div>
         <div>
           <h3>HealthBridge</h3>
@@ -384,7 +384,7 @@ footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--m
       </div>
 
       <!-- 2. NeuroNex: Matching Bento Card -->
-      <div class="row project-card bento-card">
+      <div class="row project-card bento-card" data-protea-proof="cv:neuronex">
         <div>
           <h3>NeuroNex</h3>
           <div class="pill-group">
@@ -439,21 +439,21 @@ footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--m
     <div class="infinite-cards-wrap" id="infinite-cards-wrap" aria-label="Achievements carousel">
       <div class="infinite-cards-track">
         <!-- Set 1 -->
-        <div class="tilt-card" data-category="leadership"><div class="tilt-card-inner"><dt>Google Student Ambassador 2026</dt><dd>Among the top ambassadors nationally, with the Celestial badge. Runs monthly Gemini product trials on campus.</dd></div></div>
-        <div class="tilt-card" data-category="leadership"><div class="tilt-card-inner"><dt>AWS Student Builder Campus Leader</dt><dd>Selected as the college's Campus Leader (one seat per college) after qualifying interview.</dd></div></div>
-        <div class="tilt-card" data-category="leadership"><div class="tilt-card-inner"><dt>Fund My Crazy, IIT Delhi</dt><dd>Invited as a Google Student Ambassador to attend and watch the event, where 10 ideas competed for a ₹1 Crore prize pool.</dd></div></div>
-        <div class="tilt-card" data-category="hackathons"><div class="tilt-card-inner"><dt>IDE Bootcamp 2026</dt><dd>Finalist with <a href="https://health-bridge-frontend-rosy.vercel.app/login" target="_blank" rel="noopener noreferrer" class="highlight-project-link" aria-label="Open HealthBridge project website (opens in new tab)">HealthBridge <span class="arrow" aria-hidden="true">↗</span></a>.</dd></div></div>
-        <div class="tilt-card" data-category="hackathons"><div class="tilt-card-inner"><dt>Hackathons</dt><dd>Top 15 teams at the Dronpratimb college hackathon, participant at the national UIDAI Hackathon, and NeuroNex 2026 at VIT Bhopal.</dd></div></div>
-        <div class="tilt-card" data-category="hackathons"><div class="tilt-card-inner"><dt>Naukri Campus Young Turks 2026</dt><dd>Rank 24,965 out of 4 lakh+ students in Round 1, and qualified for Round 2 in the Coding track.</dd></div></div>
-        <div class="tilt-card" data-category="badges"><div class="tilt-card-inner"><dt>Credly Badges</dt><dd>60+ verified skill badges across Google Cloud, AI/ML and software development.</dd></div></div>
+        <div class="tilt-card" data-category="leadership" data-protea-proof="highlight:gsa-2026"><div class="tilt-card-inner"><dt>Google Student Ambassador 2026</dt><dd>Among the top ambassadors nationally, with the Celestial badge. Runs monthly Gemini product trials on campus.</dd></div></div>
+        <div class="tilt-card" data-category="leadership" data-protea-proof="highlight:aws-campus-leader"><div class="tilt-card-inner"><dt>AWS Student Builder Campus Leader</dt><dd>Selected as the college's Campus Leader (one seat per college) after qualifying interview.</dd></div></div>
+        <div class="tilt-card" data-category="leadership" data-protea-proof="highlight:fund-my-crazy"><div class="tilt-card-inner"><dt>Fund My Crazy, IIT Delhi</dt><dd>Invited as a Google Student Ambassador to attend and watch the event, where 10 ideas competed for a ₹1 Crore prize pool.</dd></div></div>
+        <div class="tilt-card" data-category="hackathons" data-protea-proof="highlight:ide-bootcamp"><div class="tilt-card-inner"><dt>IDE Bootcamp 2026</dt><dd>Finalist with <a href="https://health-bridge-frontend-rosy.vercel.app/login" target="_blank" rel="noopener noreferrer" class="highlight-project-link" aria-label="Open HealthBridge project website (opens in new tab)">HealthBridge <span class="arrow" aria-hidden="true">↗</span></a>.</dd></div></div>
+        <div class="tilt-card" data-category="hackathons" data-protea-proof="highlight:hackathons"><div class="tilt-card-inner"><dt>Hackathons</dt><dd>Top 15 teams at the Dronpratimb college hackathon, participant at the national UIDAI Hackathon, and NeuroNex 2026 at VIT Bhopal.</dd></div></div>
+        <div class="tilt-card" data-category="hackathons" data-protea-proof="highlight:young-turks"><div class="tilt-card-inner"><dt>Naukri Campus Young Turks 2026</dt><dd>Rank 24,965 out of 4 lakh+ students in Round 1, and qualified for Round 2 in the Coding track.</dd></div></div>
+        <div class="tilt-card" data-category="badges" data-protea-proof="highlight:credly-badges"><div class="tilt-card-inner"><dt>Credly Badges</dt><dd>60+ verified skill badges across Google Cloud, AI/ML and software development.</dd></div></div>
         <!-- Set 2 (for seamless infinite loop) -->
-        <div class="tilt-card" aria-hidden="true" data-category="leadership"><div class="tilt-card-inner"><dt>Google Student Ambassador 2026</dt><dd>Among the top ambassadors nationally, with the Celestial badge. Runs monthly Gemini product trials on campus.</dd></div></div>
-        <div class="tilt-card" aria-hidden="true" data-category="leadership"><div class="tilt-card-inner"><dt>AWS Student Builder Campus Leader</dt><dd>Selected as the college's Campus Leader (one seat per college) after qualifying interview.</dd></div></div>
-        <div class="tilt-card" aria-hidden="true" data-category="leadership"><div class="tilt-card-inner"><dt>Fund My Crazy, IIT Delhi</dt><dd>Invited as a Google Student Ambassador to attend and watch the event, where 10 ideas competed for a ₹1 Crore prize pool.</dd></div></div>
-        <div class="tilt-card" aria-hidden="true" data-category="hackathons"><div class="tilt-card-inner"><dt>IDE Bootcamp 2026</dt><dd>Finalist with <a href="https://health-bridge-frontend-rosy.vercel.app/login" target="_blank" rel="noopener noreferrer" class="highlight-project-link" aria-label="Open HealthBridge project website (opens in new tab)" tabindex="-1">HealthBridge <span class="arrow" aria-hidden="true">↗</span></a>.</dd></div></div>
-        <div class="tilt-card" aria-hidden="true" data-category="hackathons"><div class="tilt-card-inner"><dt>Hackathons</dt><dd>Top 15 teams at the Dronpratimb college hackathon, participant at the national UIDAI Hackathon, and NeuroNex 2026 at VIT Bhopal.</dd></div></div>
-        <div class="tilt-card" aria-hidden="true" data-category="hackathons"><div class="tilt-card-inner"><dt>Naukri Campus Young Turks 2026</dt><dd>Rank 24,965 out of 4 lakh+ students in Round 1, and qualified for Round 2 in the Coding track.</dd></div></div>
-        <div class="tilt-card" aria-hidden="true" data-category="badges"><div class="tilt-card-inner"><dt>Credly Badges</dt><dd>60+ verified skill badges across Google Cloud, AI/ML and software development.</dd></div></div>
+        <div class="tilt-card" aria-hidden="true" data-category="leadership" data-protea-proof="highlight:gsa-2026"><div class="tilt-card-inner"><dt>Google Student Ambassador 2026</dt><dd>Among the top ambassadors nationally, with the Celestial badge. Runs monthly Gemini product trials on campus.</dd></div></div>
+        <div class="tilt-card" aria-hidden="true" data-category="leadership" data-protea-proof="highlight:aws-campus-leader"><div class="tilt-card-inner"><dt>AWS Student Builder Campus Leader</dt><dd>Selected as the college's Campus Leader (one seat per college) after qualifying interview.</dd></div></div>
+        <div class="tilt-card" aria-hidden="true" data-category="leadership" data-protea-proof="highlight:fund-my-crazy"><div class="tilt-card-inner"><dt>Fund My Crazy, IIT Delhi</dt><dd>Invited as a Google Student Ambassador to attend and watch the event, where 10 ideas competed for a ₹1 Crore prize pool.</dd></div></div>
+        <div class="tilt-card" aria-hidden="true" data-category="hackathons" data-protea-proof="highlight:ide-bootcamp"><div class="tilt-card-inner"><dt>IDE Bootcamp 2026</dt><dd>Finalist with <a href="https://health-bridge-frontend-rosy.vercel.app/login" target="_blank" rel="noopener noreferrer" class="highlight-project-link" aria-label="Open HealthBridge project website (opens in new tab)" tabindex="-1">HealthBridge <span class="arrow" aria-hidden="true">↗</span></a>.</dd></div></div>
+        <div class="tilt-card" aria-hidden="true" data-category="hackathons" data-protea-proof="highlight:hackathons"><div class="tilt-card-inner"><dt>Hackathons</dt><dd>Top 15 teams at the Dronpratimb college hackathon, participant at the national UIDAI Hackathon, and NeuroNex 2026 at VIT Bhopal.</dd></div></div>
+        <div class="tilt-card" aria-hidden="true" data-category="hackathons" data-protea-proof="highlight:young-turks"><div class="tilt-card-inner"><dt>Naukri Campus Young Turks 2026</dt><dd>Rank 24,965 out of 4 lakh+ students in Round 1, and qualified for Round 2 in the Coding track.</dd></div></div>
+        <div class="tilt-card" aria-hidden="true" data-category="badges" data-protea-proof="highlight:credly-badges"><div class="tilt-card-inner"><dt>Credly Badges</dt><dd>60+ verified skill badges across Google Cloud, AI/ML and software development.</dd></div></div>
       </div>
     </div>
   </section>
@@ -485,6 +485,6 @@ footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--m
 <script src="ascii.js"></script>
 <script src="transitions.js"></script>
 <script type="module" src="hero-bg.js"></script>
-  <script src="living-background.js" defer></script>
+  <script src="living-background.js?v=hv2" defer></script>
 </body>
 </html>
