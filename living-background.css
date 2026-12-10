@@ -1,0 +1,24 @@
+/* Protea Living Background (drop-in, prefers-reduced-motion & mobile-tap safe) */
+.protea-living-bg {
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  opacity: 0; transition: opacity 420ms ease, transform 600ms ease;
+  background-size: cover; background-position: center;
+  filter: blur(2px) brightness(0.32) saturate(1.15);
+}
+.protea-living-bg.active { opacity: 1; }
+.protea-living-card {
+  position: fixed; right: 20px; bottom: 20px; z-index: 60;
+  max-width: 360px; padding: 14px 16px; border-radius: 14px;
+  background: rgba(18, 14, 20, 0.9); color: #f8fafc;
+  border: 1px solid rgba(244, 114, 182, 0.35);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+  backdrop-filter: blur(10px); display: none;
+}
+.protea-living-card.open { display: block; }
+.protea-living-links { display: flex; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
+.protea-living-links a {
+  color: #f472b6; text-decoration: none; font-size: 13px; font-weight: 600;
+}
+@media (prefers-reduced-motion: reduce) {
+  .protea-living-bg { transition: none !important; transform: none !important; }
+}

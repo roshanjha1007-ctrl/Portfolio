@@ -1,0 +1,365 @@
+{
+  "generated_at": "2026-12-10T11:20:21+00:00",
+  "page_weight_budget_kb": 1500,
+  "max_image_kb": 120,
+  "projects": [
+    {
+      "id": "github:roshanjha1007-ctrl/Bulksetu",
+      "kind": "project",
+      "title": "Bulksetu",
+      "summary": "Built project",
+      "skills": [],
+      "live_url": "",
+      "repo_url": "https://github.com/roshanjha1007-ctrl/Bulksetu",
+      "is_private": false,
+      "preview_image": "",
+      "mode": "project_card"
+    },
+    {
+      "id": "cv:healthbridge",
+      "kind": "project",
+      "title": "HealthBridge \u2013 Rural Healthcare Telemedicine Platform",
+      "summary": "Built a rural-first telemedicine platform supporting doctor booking, video consultations and secure payments across patient, doctor and field-agent workflows; taken to Smart India Hackathon 2026 after",
+      "skills": [
+        "React",
+        "Socket.io",
+        "MongoDB",
+        "LiveKit",
+        "Express"
+      ],
+      "live_url": "",
+      "repo_url": "",
+      "is_private": false,
+      "preview_image": "",
+      "mode": "project_card"
+    },
+    {
+      "id": "github:roshanjha1007-ctrl/NalNeel",
+      "kind": "project",
+      "title": "NalNeel",
+      "summary": "Built project",
+      "skills": [
+        "JavaScript"
+      ],
+      "live_url": "",
+      "repo_url": "https://github.com/roshanjha1007-ctrl/NalNeel",
+      "is_private": false,
+      "preview_image": "",
+      "mode": "project_card"
+    },
+    {
+      "id": "cv:neuronex",
+      "kind": "project",
+      "title": "NeuroNex \u2013 Neuromorphic Computing Prototype",
+      "summary": "Built a working neuromorphic-computing prototype during a 24-hour hackathon at VIT Bhopal from zero domain knowledge in a five-member team.",
+      "skills": [
+        "scikit-learn",
+        "WebSockets",
+        "TensorFlow",
+        "Python",
+        "FastAPI"
+      ],
+      "live_url": "",
+      "repo_url": "",
+      "is_private": false,
+      "preview_image": "",
+      "mode": "project_card"
+    },
+    {
+      "id": "github:roshanjha1007-ctrl/Portfolio",
+      "kind": "project",
+      "title": "Portfolio",
+      "summary": "Built project",
+      "skills": [
+        "JavaScript"
+      ],
+      "live_url": "",
+      "repo_url": "https://github.com/roshanjha1007-ctrl/Portfolio",
+      "is_private": false,
+      "preview_image": "",
+      "mode": "project_card"
+    },
+    {
+      "id": "github:roshanjha1007-ctrl/protea",
+      "kind": "project",
+      "title": "protea",
+      "summary": "Built project",
+      "skills": [
+        "Python"
+      ],
+      "live_url": "",
+      "repo_url": "https://github.com/roshanjha1007-ctrl/protea",
+      "is_private": false,
+      "preview_image": "",
+      "mode": "project_card"
+    },
+    {
+      "id": "github:roshanjha1007-ctrl/Subscription_Management_System",
+      "kind": "project",
+      "title": "Subscription_Management_System",
+      "summary": "Built project",
+      "skills": [
+        "TypeScript"
+      ],
+      "live_url": "",
+      "repo_url": "https://github.com/roshanjha1007-ctrl/Subscription_Management_System",
+      "is_private": false,
+      "preview_image": "",
+      "mode": "project_card"
+    },
+    {
+      "id": "github:roshanjha1007-ctrl/TaskNotes",
+      "kind": "project",
+      "title": "TaskNotes",
+      "summary": "TaskNotes helps you go beyond simple to-do lists. Attach rich notes to any task, mark progress, and filter your work by status so nothing falls through the cracks.",
+      "skills": [
+        "TypeScript"
+      ],
+      "live_url": "",
+      "repo_url": "https://github.com/roshanjha1007-ctrl/TaskNotes",
+      "is_private": false,
+      "preview_image": "",
+      "mode": "project_card"
+    },
+    {
+      "id": "github:roshanjha1007-ctrl/vkc1",
+      "kind": "project",
+      "title": "vkc1",
+      "summary": "Built project",
+      "skills": [
+        "JavaScript"
+      ],
+      "live_url": "",
+      "repo_url": "https://github.com/roshanjha1007-ctrl/vkc1",
+      "is_private": false,
+      "preview_image": "",
+      "mode": "project_card"
+    }
+  ],
+  "credentials": [
+    {
+      "id": "skills:1a630d2eeaaee9",
+      "kind": "credential",
+      "title": "Arcade Voyage: App Modernization",
+      "issuer": "Google Skills",
+      "issued_at": "Sep 28, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28440371",
+      "posts": []
+    },
+    {
+      "id": "skills:c2c4adbd64e4b7",
+      "kind": "credential",
+      "title": "Arcade Trail: Data Engineering and Security",
+      "issuer": "Google Skills",
+      "issued_at": "Sep 27, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28415925",
+      "posts": []
+    },
+    {
+      "id": "skills:a5a1ff2cd7dd6c",
+      "kind": "credential",
+      "title": "Create a Secure Data Lake on Cloud Storage",
+      "issuer": "Google Skills",
+      "issued_at": "Sep 27, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28415940",
+      "posts": []
+    },
+    {
+      "id": "skills:37397afe216112",
+      "kind": "credential",
+      "title": "Create a Streaming Data Lake on Cloud Storage",
+      "issuer": "Google Skills",
+      "issued_at": "Sep 27, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28413391",
+      "posts": []
+    },
+    {
+      "id": "skills:43f5bd8a002d05",
+      "kind": "credential",
+      "title": "Analyze Images with the Cloud Vision API",
+      "issuer": "Google Skills",
+      "issued_at": "Oct 4, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28633925",
+      "posts": []
+    },
+    {
+      "id": "skills:b517d10f1e546a",
+      "kind": "credential",
+      "title": "Arcade Adventure: Google Cloud ML APIs",
+      "issuer": "Google Skills",
+      "issued_at": "Oct 30, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29251232",
+      "posts": []
+    },
+    {
+      "id": "skills:6b2032b279e50b",
+      "kind": "credential",
+      "title": "Arcade Simulator: Site Reliability Engineer",
+      "issuer": "Google Skills",
+      "issued_at": "Oct 30, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29247993",
+      "posts": []
+    },
+    {
+      "id": "skills:039259f9f594c8",
+      "kind": "credential",
+      "title": "Implement DevOps Workflows in Google Cloud",
+      "issuer": "Google Skills",
+      "issued_at": "Oct 30, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29247033",
+      "posts": []
+    },
+    {
+      "id": "skills:f26db3fca2d1d1",
+      "kind": "credential",
+      "title": "Trick-or-Metric",
+      "issuer": "Google Skills",
+      "issued_at": "Oct 30, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29244751",
+      "posts": []
+    },
+    {
+      "id": "skills:3b7a9aa36fc183",
+      "kind": "credential",
+      "title": "Analyze Speech and Language with Google APIs",
+      "issuer": "Google Skills",
+      "issued_at": "Oct 3, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28628006",
+      "posts": []
+    },
+    {
+      "id": "skills:520fb3f7b52b8f",
+      "kind": "credential",
+      "title": "Arcade Voyage: Language, Voice, and Multimodal Processing",
+      "issuer": "Google Skills",
+      "issued_at": "Oct 3, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28628218",
+      "posts": []
+    },
+    {
+      "id": "skills:1580e6f8bd8816",
+      "kind": "credential",
+      "title": "Implement Speech and Language Solutions with Pre-trained APIs",
+      "issuer": "Google Skills",
+      "issued_at": "Oct 3, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28628228",
+      "posts": []
+    },
+    {
+      "id": "skills:3910e356cfe2b4",
+      "kind": "credential",
+      "title": "Arcade Base Camp October 2026",
+      "issuer": "Google Skills",
+      "issued_at": "Oct 2, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28603863",
+      "posts": []
+    },
+    {
+      "id": "skills:b2c1c695a5c906",
+      "kind": "credential",
+      "title": "Develop Your Google Cloud Network",
+      "issuer": "Google Skills",
+      "issued_at": "Oct 2, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/28603873",
+      "posts": []
+    },
+    {
+      "id": "skills:2a680ed9eac638",
+      "kind": "credential",
+      "title": "Google DeepMind: Train A Small Language Model",
+      "issuer": "Google Skills",
+      "issued_at": "Nov 29, 2026 EST",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/30000166",
+      "posts": []
+    },
+    {
+      "id": "skills:b8b35eb1365129",
+      "kind": "credential",
+      "title": "Analyze BigQuery Data in Connected Sheets",
+      "issuer": "Google Skills",
+      "issued_at": "Nov 28, 2026 EST",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29985412",
+      "posts": []
+    },
+    {
+      "id": "skills:dbb4ce90a0d98b",
+      "kind": "credential",
+      "title": "Develop and Secure APIs with Apigee X",
+      "issuer": "Google Skills",
+      "issued_at": "Nov 28, 2026 EST",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29999388",
+      "posts": []
+    },
+    {
+      "id": "skills:e9c3a23c506272",
+      "kind": "credential",
+      "title": "Create and Manage Cloud SQL for PostgreSQL Instances",
+      "issuer": "Google Skills",
+      "issued_at": "Nov 27, 2026 EST",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29985274",
+      "posts": []
+    },
+    {
+      "id": "skills:96cadb24b9d795",
+      "kind": "credential",
+      "title": "Arcade Base Camp November 2026",
+      "issuer": "Google Skills",
+      "issued_at": "Nov 19, 2026 EST",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29753677",
+      "posts": []
+    },
+    {
+      "id": "skills:ff843566e27642",
+      "kind": "credential",
+      "title": "Develop Gen AI Apps with Gemini and Streamlit",
+      "issuer": "Google Skills",
+      "issued_at": "Nov 19, 2026 EST",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/29755616",
+      "posts": []
+    },
+    {
+      "id": "skills:385ba56c25e253",
+      "kind": "credential",
+      "title": "Create Your First Gemini Enterprise Application",
+      "issuer": "Google Skills",
+      "issued_at": "Jul 31, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/26165022",
+      "posts": []
+    },
+    {
+      "id": "skills:d3c7ab4e710027",
+      "kind": "credential",
+      "title": "Engineer AI Agents with Agent Development Kit (ADK)",
+      "issuer": "Google Skills",
+      "issued_at": "Jul 31, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/26177231",
+      "posts": []
+    },
+    {
+      "id": "skills:aa1639eebe91d9",
+      "kind": "credential",
+      "title": "Optimize Costs for Google Kubernetes Engine",
+      "issuer": "Google Skills",
+      "issued_at": "Jul 29, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/26064503",
+      "posts": []
+    },
+    {
+      "id": "skills:60836ac772f7f6",
+      "kind": "credential",
+      "title": "Safe Spaces",
+      "issuer": "Google Skills",
+      "issued_at": "Jul 29, 2026 EDT",
+      "url": "https://www.skills.google/public_profiles/3627ba7f-261a-465a-b769-d2da955b5581/badges/26064439",
+      "posts": []
+    }
+  ],
+  "achievements": [
+    "Google Student Ambassador 2026 \u2013 among the top ambassadors nationally; conducted Gemini sessions reaching 100+ students.",
+    "AWS Student Builder Campus Leader \u2013 selected as the college campus representative after a qualifying interview.",
+    "Wadhwani Foundation IDE Bootcamp 2026 \u2013 finalist with HealthBridge.",
+    "Naukri Campus Young Turks 2026 \u2013 Rank 24,965 among 4 lakh+ participants in Round 1; qualified for Round 2 (Coding track).",
+    "Hackathons \u2013 Top 15 teams at Dronpratimb college hackathon; participant in the national UIDAI Hackathon and NeuroNex 2026."
+  ],
+  "dead_links": []
+}
